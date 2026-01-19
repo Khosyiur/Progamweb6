@@ -1,0 +1,834 @@
+CRITICAL - 2026-01-12 01:28:05 --> Error: Class "App\Models\UserModel" not found
+[Method: GET, Route: crud]
+in APPPATH\Controllers\Crud.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Crud->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+CRITICAL - 2026-01-12 01:28:06 --> Error: Class "App\Models\UserModel" not found
+[Method: GET, Route: crud]
+in APPPATH\Controllers\Crud.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Crud->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+CRITICAL - 2026-01-12 01:31:39 --> Error: Class "App\Models\UserModel" not found
+[Method: GET, Route: crud]
+in APPPATH\Controllers\Crud.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Crud->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+CRITICAL - 2026-01-12 01:31:39 --> Error: Class "App\Models\UserModel" not found
+[Method: GET, Route: crud]
+in APPPATH\Controllers\Crud.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Crud->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+CRITICAL - 2026-01-12 01:31:40 --> Error: Class "App\Models\UserModel" not found
+[Method: GET, Route: crud]
+in APPPATH\Controllers\Crud.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Crud->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+CRITICAL - 2026-01-12 01:31:50 --> Error: Class "App\Models\UserModel" not found
+[Method: GET, Route: crud]
+in APPPATH\Controllers\Crud.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Crud->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+CRITICAL - 2026-01-12 01:33:38 --> Error: Class "App\Models\UserModel" not found
+[Method: GET, Route: crud]
+in APPPATH\Controllers\Crud.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Crud->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+CRITICAL - 2026-01-12 01:33:39 --> Error: Class "App\Models\UserModel" not found
+[Method: GET, Route: crud]
+in APPPATH\Controllers\Crud.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Crud->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+CRITICAL - 2026-01-12 01:33:40 --> Error: Class "App\Models\UserModel" not found
+[Method: GET, Route: crud]
+in APPPATH\Controllers\Crud.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Crud->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+ERROR - 2026-01-12 01:36:44 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: YES) in C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\app\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+#7 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(933): App\Controllers\Crud->index()
+#8 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#9 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\rewrite.php(44): require_once('C:\\Storage\\Docu...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: YES) in C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\app\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+#6 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(933): App\Controllers\Crud->index()
+#7 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#8 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\rewrite.php(44): require_once('C:\\Storage\\Docu...')
+#13 {main}
+CRITICAL - 2026-01-12 01:36:44 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: YES)
+[Method: GET, Route: crud]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `user`', [], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+ERROR - 2026-01-12 01:36:44 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: YES) in C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\app\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+#7 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(933): App\Controllers\Crud->index()
+#8 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#9 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\rewrite.php(44): require_once('C:\\Storage\\Docu...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: YES) in C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\app\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+#6 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(933): App\Controllers\Crud->index()
+#7 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#8 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\rewrite.php(44): require_once('C:\\Storage\\Docu...')
+#13 {main}
+CRITICAL - 2026-01-12 01:36:44 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: YES)
+[Method: GET, Route: crud]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `user`', [], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+ERROR - 2026-01-12 01:36:45 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: YES) in C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\app\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+#7 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(933): App\Controllers\Crud->index()
+#8 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#9 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\rewrite.php(44): require_once('C:\\Storage\\Docu...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: YES) in C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\app\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+#6 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(933): App\Controllers\Crud->index()
+#7 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#8 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\rewrite.php(44): require_once('C:\\Storage\\Docu...')
+#13 {main}
+CRITICAL - 2026-01-12 01:36:45 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: YES)
+[Method: GET, Route: crud]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `user`', [], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+ERROR - 2026-01-12 01:36:45 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: YES) in C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\app\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+#7 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(933): App\Controllers\Crud->index()
+#8 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#9 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\rewrite.php(44): require_once('C:\\Storage\\Docu...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: YES) in C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\app\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+#6 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(933): App\Controllers\Crud->index()
+#7 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#8 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\rewrite.php(44): require_once('C:\\Storage\\Docu...')
+#13 {main}
+CRITICAL - 2026-01-12 01:36:45 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: YES)
+[Method: GET, Route: crud]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `user`', [], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+ERROR - 2026-01-12 01:38:00 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: YES) in C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\app\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+#7 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(933): App\Controllers\Crud->index()
+#8 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#9 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\rewrite.php(44): require_once('C:\\Storage\\Docu...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: YES) in C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\app\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+#6 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(933): App\Controllers\Crud->index()
+#7 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#8 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\rewrite.php(44): require_once('C:\\Storage\\Docu...')
+#13 {main}
+CRITICAL - 2026-01-12 01:38:00 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: YES)
+[Method: GET, Route: crud]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `user`', [], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+ERROR - 2026-01-12 01:38:02 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: YES) in C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\app\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+#7 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(933): App\Controllers\Crud->index()
+#8 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#9 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\rewrite.php(44): require_once('C:\\Storage\\Docu...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: YES) in C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\app\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+#6 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(933): App\Controllers\Crud->index()
+#7 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#8 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\rewrite.php(44): require_once('C:\\Storage\\Docu...')
+#13 {main}
+CRITICAL - 2026-01-12 01:38:02 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: YES)
+[Method: GET, Route: crud]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `user`', [], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+ERROR - 2026-01-12 01:38:02 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: YES) in C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\app\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+#7 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(933): App\Controllers\Crud->index()
+#8 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#9 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\rewrite.php(44): require_once('C:\\Storage\\Docu...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: YES) in C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\app\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+#6 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(933): App\Controllers\Crud->index()
+#7 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#8 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\rewrite.php(44): require_once('C:\\Storage\\Docu...')
+#13 {main}
+CRITICAL - 2026-01-12 01:38:02 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: YES)
+[Method: GET, Route: crud]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `user`', [], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+ERROR - 2026-01-12 01:38:02 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: YES) in C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\app\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+#7 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(933): App\Controllers\Crud->index()
+#8 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#9 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\rewrite.php(44): require_once('C:\\Storage\\Docu...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: YES) in C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\app\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+#6 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(933): App\Controllers\Crud->index()
+#7 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#8 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\rewrite.php(44): require_once('C:\\Storage\\Docu...')
+#13 {main}
+CRITICAL - 2026-01-12 01:38:02 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: YES)
+[Method: GET, Route: crud]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `user`', [], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+ERROR - 2026-01-12 01:38:02 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: YES) in C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\app\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+#7 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(933): App\Controllers\Crud->index()
+#8 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#9 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\rewrite.php(44): require_once('C:\\Storage\\Docu...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: YES) in C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\app\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+#6 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(933): App\Controllers\Crud->index()
+#7 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#8 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\rewrite.php(44): require_once('C:\\Storage\\Docu...')
+#13 {main}
+CRITICAL - 2026-01-12 01:38:02 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: YES)
+[Method: GET, Route: crud]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `user`', [], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+ERROR - 2026-01-12 01:38:48 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: YES) in C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\app\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+#7 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(933): App\Controllers\Crud->index()
+#8 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#9 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\rewrite.php(44): require_once('C:\\Storage\\Docu...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: YES) in C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\app\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+#6 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(933): App\Controllers\Crud->index()
+#7 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#8 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\rewrite.php(44): require_once('C:\\Storage\\Docu...')
+#13 {main}
+CRITICAL - 2026-01-12 01:38:48 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: YES)
+[Method: GET, Route: crud]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `user`', [], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+ERROR - 2026-01-12 01:38:58 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: YES) in C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\app\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+#7 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(933): App\Controllers\Crud->index()
+#8 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#9 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\rewrite.php(44): require_once('C:\\Storage\\Docu...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: YES) in C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\app\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+#6 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(933): App\Controllers\Crud->index()
+#7 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#8 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\rewrite.php(44): require_once('C:\\Storage\\Docu...')
+#13 {main}
+CRITICAL - 2026-01-12 01:38:58 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: YES)
+[Method: GET, Route: crud]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `user`', [], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+ERROR - 2026-01-12 01:38:58 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: YES) in C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php(201): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), '', 3306, '', 0)
+#1 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\app\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+#7 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(933): App\Controllers\Crud->index()
+#8 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#9 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\rewrite.php(44): require_once('C:\\Storage\\Docu...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: YES) in C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#5 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\app\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+#6 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(933): App\Controllers\Crud->index()
+#7 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+#8 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\Storage\Documents\PERKULIAHAN\Semester 5\Pemrograman Web II\praktikum\BAB6\system\rewrite.php(44): require_once('C:\\Storage\\Docu...')
+#13 {main}
+CRITICAL - 2026-01-12 01:38:58 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: YES)
+[Method: GET, Route: crud]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `user`', [], false)
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 5 APPPATH\Controllers\Crud.php(19): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+CRITICAL - 2026-01-12 01:42:19 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "index.php"
+[Method: GET, Route: crud]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('index.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('index', [], true)
+ 3 APPPATH\Controllers\Crud.php(18): view('index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+CRITICAL - 2026-01-12 01:42:23 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "index.php"
+[Method: GET, Route: crud]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('index.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('index', [], true)
+ 3 APPPATH\Controllers\Crud.php(18): view('index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+CRITICAL - 2026-01-12 01:42:24 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "index.php"
+[Method: GET, Route: crud]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('index.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('index', [], true)
+ 3 APPPATH\Controllers\Crud.php(18): view('index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+CRITICAL - 2026-01-12 01:42:38 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "index.php"
+[Method: GET, Route: crud]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('index.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('index', [], true)
+ 3 APPPATH\Controllers\Crud.php(18): view('index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+CRITICAL - 2026-01-12 01:42:47 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "index.php"
+[Method: GET, Route: crud]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('index.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('index', [], true)
+ 3 APPPATH\Controllers\Crud.php(18): view('index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+CRITICAL - 2026-01-12 01:42:47 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "index.php"
+[Method: GET, Route: crud]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('index.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('index', [], true)
+ 3 APPPATH\Controllers\Crud.php(18): view('index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Storage\\Documents\\PERKULIAHAN\\Semester 5\\Pemrograman Web II\\praktikum\\BAB6\\public\\index.php')
+DEBUG - 2026-01-12 02:37:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 02:37:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 02:37:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 02:37:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 02:38:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 02:38:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 02:38:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 02:38:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 02:55:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 02:55:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 02:56:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 02:56:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 02:56:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 02:56:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 02:56:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 02:56:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 02:56:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 02:57:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 02:57:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 02:57:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 02:59:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 02:59:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 02:59:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:00:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:00:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:02:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:03:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:03:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:03:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:03:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:03:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:04:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:07:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:07:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:07:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:07:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:07:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:07:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:07:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:07:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:07:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:08:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:08:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:08:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:08:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:08:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:08:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:11:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:11:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:11:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:11:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:11:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:11:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-01-12 03:11:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
